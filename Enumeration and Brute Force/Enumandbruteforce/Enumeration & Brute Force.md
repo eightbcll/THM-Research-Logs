@@ -1,8 +1,6 @@
----
+
 title: Enumeration & Brute Force
-updated: 2026-11-27 01:47:58Z
-created: 2026-11-26 22:07:39Z
----
+
 
 **What is authentication enumeration?**
 
