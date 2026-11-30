@@ -1,5 +1,4 @@
 
-![[Pasted image 20261129231147.png]]
 
 src: https://tryhackme.com/room/contentdiscoveryx
 # Connection
@@ -233,9 +232,6 @@ Once youve identified the framework (from header , inspecting page src for comme
 ```
 https://static-labs.tryhackme.cloud/sites/thm-web-framework/
 ```
-
-![[Pasted image 20261130003350.png]]
-
 
 
 View the Acme IT Support page source at `http://10.49.163.149`, there's a comment at the bottom of every page with a link to the framework's website. Follow that link and check the documentation to find the administration portal path. Access that path on the Acme IT Support site and log in with the default  `admin` / `admin` credentials to retrieve the flag.
