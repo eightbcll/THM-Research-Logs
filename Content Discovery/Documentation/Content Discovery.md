@@ -1,4 +1,4 @@
-![Uploading image.png…]()
+
 
 src: https://tryhackme.com/room/contentdiscoveryx
 # Connection
