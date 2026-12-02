@@ -1,5 +1,5 @@
 
-![[Pasted image 20261201202947.png]]
+
 
 src : https://tryhackme.com/room/wififundamentalsandrecon
 ## Learning Objectives
@@ -43,7 +43,7 @@ Three terms describe the identity of a wireless network and are routinely confla
 A single network such as CorpNet may be advertised by several access pointsPasted image 20261202001543.png
 	- Each with distinct BSSID to maintain coverage across a site.
 	- The count of access points is therefore the count of BSSIDs, and the count of networks is the count of ESSIDs.
-![[Pasted image 20261201210812.png]]
+
 
 
 #### Channels and Frequency Bands
@@ -98,7 +98,7 @@ The channel number doesn't mean 1 MHz, 2 MHz, or 6 MHz. It simply identifies a p
 
 
 
-![[Pasted image 20261201214721.png]]
+
 
 
 # 802.11 Frame
@@ -167,7 +167,7 @@ A probe request is a management frame sent by a wireless client (phone , device)
 - A probe response is the reply sent by the access point when it receives matching Probe request.
 - An access point that hosts a probed network replies with a **probe response**, carrying much the same information as a beacon
 
-![[Pasted image 20261201232408.png]]
+
 
 ## Authentication, Association and Deauthentication
 
@@ -389,7 +389,7 @@ airodump-ng performs channel hopping within it, moving between channels several 
  A scan should run for 30 to 60 seconds to allow several passes across every channel, and is stopped with Ctrl+C.
 ```
 
-![[Pasted image 20261202001543.png]]
+
 
 
 #### Decoding the columns
@@ -621,7 +621,7 @@ Job's done, have a nice day :)
 
 mdk4 read the SSID length from a beacon as 9 then tests only the nine character candidates and skip remainder.
 
-![[Pasted image 20261202021826.png]]
+
 
 
 A hidden SSID is not a security control. The name was withheld from the beacons, the length was disclosed regardless, no client existed for the configuration to protect, and a short wordlist completed the recovery. Hidden networks are treated exactly as visible ones are.
@@ -777,7 +777,7 @@ home2g-01.cap  home2g-01.csv  home2g-01.kismet.csv  home2g-01.kismet.netxml  hom
 
 ```
 
-![[Pasted image 20261202030705.png]]
+
 
 Where only the summary is required, airodump-ng can be restricted to CSV output:
 
